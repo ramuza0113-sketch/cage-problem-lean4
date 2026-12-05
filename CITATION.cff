@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or cage upper-bound certificates, please cite it as below."
+authors:
+  - family-names: "Hashimoto"
+    given-names: "Katsutoshi"
+    orcid: "https://orcid.org/0009-0009-8292-5085"
+    affiliation: "Independent Researcher, Kyoto, Japan"
+title: "cage-problem-lean4: Lean 4 Formalization of Bilateral Good Structures, Bipartite Splicing, Metabelian Obstructions, and Cage Upper-Bound Certificates"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/ramuza0113-sketch/cage-problem-lean4"
+keywords:
+  - cage-problem
+  - generalized-hexagons
+  - algebraic-combinatorics
+  - cayley-graphs
+  - lean4
+  - formal-verification

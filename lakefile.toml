@@ -1,0 +1,16 @@
+name = "cage_problem"
+version = "1.0.0"
+keywords = ["math", "combinatorics", "graph-theory", "cage-problem", "generalized-polygons"]
+defaultTargets = ["CageProblem"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "CageProblem"
