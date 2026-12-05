@@ -7,6 +7,7 @@ authors:
     affiliation: "Independent Researcher, Kyoto, Japan"
 title: "cage-problem-lean4: Lean 4 Formalization of Bilateral Good Structures, Bipartite Splicing, Metabelian Obstructions, and Cage Upper-Bound Certificates"
 version: 1.0.0
+doi: "10.5281/zenodo.24858332"
 date-released: 2026-12-05
 license: MIT
 repository-code: "https://github.com/ramuza0113-sketch/cage-problem-lean4"

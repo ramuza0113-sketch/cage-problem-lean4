@@ -2,7 +2,8 @@
 
 **Lean 4 Formalization of Bilateral Good Structures, Bipartite Splicing Cascades, Metabelian Obstructions, and Pure-Kernel Cage Upper-Bound Certificates**
 
-Author: **Katsutoshi Hashimoto** (Independent Researcher, Kyoto, Japan; ORCID: [`0009-0009-8292-5085`](https://orcid.org/0009-0009-8292-5085))
+Author: **Katsutoshi Hashimoto** (Independent Researcher, Kyoto, Japan; ORCID: [`0009-0009-8292-5085`](https://orcid.org/0009-0009-8292-5085))  
+Software Archive DOI: [`10.5281/zenodo.24858332`](https://doi.org/10.5281/zenodo.24858332) | Preprint DOI: [`10.5281/zenodo.24858352`](https://doi.org/10.5281/zenodo.24858352)
 
 ---
 
